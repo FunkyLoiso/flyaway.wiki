@@ -1,5 +1,6 @@
 #### Some useful links
 [Sensor Fusion on Android](http://www.youtube.com/watch?v=C7JQ7Rpwn2k&hd=1)  
+[Sebastian Madgwick sensor fusion algorithms](http://www.x-io.co.uk/open-source-imu-and-ahrs-algorithms/)  
 [Control loop frequency discussion](http://robotics.stackexchange.com/questions/231/what-frequency-does-my-quadcopter-output-sense-calculate-output-update-loop-need)
 ##### Hefty Copter
 [Control function layers](http://diydrones.com/forum/topics/quadcopter-control-function-layers)  
