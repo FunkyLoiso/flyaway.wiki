@@ -8,3 +8,6 @@
 ##### Kalman filter
 [Filter purpose discussion](http://robotics.stackexchange.com/questions/277/why-do-i-need-a-kalman-filter)  
 [Kalman filter wikipedia](http://en.wikipedia.org/wiki/Kalman_filter)
+##### Matlab simulation
+[Quadcopter dynamic modeling and simulation](https://github.com/dch33/Quad-Sim)  
+[Included example](http://www.mathworks.com/help/aeroblks/examples/quadcopter-project.html#zmw57dd0e1270)
